@@ -71,8 +71,5 @@
 
 - [服务介绍](https://github.com/Luna3458/Connectigo-VPN)
 - [订阅地址导航](https://github.com/Luna3458/Connectigo-VPN-Subscription)
-- [查看套餐与注册（邀请链接）](https://vpn001.connectigo.net/#/register?code=vqOU3uxP)
+- [查看套餐与注册（邀请链接）](https://vpn005.connectigo.net/#/register?code=vqOU3uxP)
 
----
-
-*本篇用于连接问题排查。文中含邀请链接，注册或购买可能为发布者带来奖励。*
