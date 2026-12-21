@@ -2,7 +2,7 @@
 
 
 ### 🌐 官方通道
-* **官网注册地址**：👉 [connectigo.net](https://user.connectigo.net/#/register?code=pbYK3FM0) *(新用户送体验流量)*
+* **官网注册地址**：👉 [vpn005.connectigo.net](https://vpn005.connectigo.net/#/register?code=vqOU3uxP) *(新用户送体验流量)*
 * **TG 官方频道**：📢 [@connectigovpn](https://t.me/connectigovpn)
 * **TG 在线客服**：🛠️ [@connectigo_support](https://t.me/connectigo_support) *(联系客服领免费试用)*
 
@@ -39,10 +39,11 @@
 * **福利**：新用户订购尊享超值折扣。
 
 
-👉 [【点击前往 Connectigo 官网开通】](https://user.connectigo.net/#/register?code=pbYK3FM0)
+👉 [【点击前往 Connectigo 官网开通】](https://vpn005.connectigo.net/#/register?code=vqOU3uxP)
 
 ---
 
 ### 网络连接排查
 
 - [手机热点能用，Wi-Fi 却连不上？Connectigo 网络切换排查](wifi-hotspot-troubleshooting.md)
+- [AI 编程工具长时间请求中断？网络排查清单](ai-coding-request-troubleshooting.md)
