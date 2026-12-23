@@ -48,3 +48,4 @@
 - [手机热点能用，Wi-Fi 却连不上？Connectigo 网络切换排查](wifi-hotspot-troubleshooting.md)
 - [AI 编程工具长时间请求中断？网络排查清单](ai-coding-request-troubleshooting.md)
 - [浏览器能联网，其他软件却连不上？代理设置排查清单](app-proxy-settings-checklist.md)
+- [视频会议卡顿、声音断断续续？Google Meet 网络排查指南](google-meet-network-troubleshooting.md)
