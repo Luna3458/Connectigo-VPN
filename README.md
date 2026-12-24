@@ -49,3 +49,4 @@
 - [AI 编程工具长时间请求中断？网络排查清单](ai-coding-request-troubleshooting.md)
 - [浏览器能联网，其他软件却连不上？代理设置排查清单](app-proxy-settings-checklist.md)
 - [视频会议卡顿、声音断断续续？Google Meet 网络排查指南](google-meet-network-troubleshooting.md)
+- [GitHub 下载速度慢、下载到一半失败怎么办？附断点续传教程](github-download-speed-guide.md)
