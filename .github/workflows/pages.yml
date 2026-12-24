@@ -1,0 +1,47 @@
+name: Publish guides to Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/configure-pages@v6
+        id: pages
+      - name: Render guides and compare with the published site
+        env:
+          PAGES_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          python3 -m venv "$RUNNER_TEMP/render"
+          "$RUNNER_TEMP/render/bin/pip" install mistune==3.2.0
+          "$RUNNER_TEMP/render/bin/python" build_pages.py --live
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v5
+        id: deployment
+      - name: Verify live files and notify IndexNow
+        if: success() && steps.deployment.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python3 -u indexnow.py
