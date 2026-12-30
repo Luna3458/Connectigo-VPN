@@ -52,6 +52,7 @@
 - [GitHub 下载速度慢、下载到一半失败怎么办？附断点续传教程](github-download-speed-guide.md)
 - [YouTube 4K 视频卡顿、一直缓冲怎么办？教你测试节点速度](youtube-buffering-troubleshooting.md)
 - [Docker pull 镜像拉取超时怎么办？Docker 网络排查指南](docker-pull-timeout-guide.md)
+- [VPN 已连接，网页提示 DNS_PROBE_FINISHED_NXDOMAIN 怎么办？](vpn-dns-troubleshooting.md)
 
 ### 流量与套餐选择
 
