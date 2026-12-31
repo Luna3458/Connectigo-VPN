@@ -57,3 +57,4 @@
 ### 流量与套餐选择
 
 - [机场流量一个月 100GB 够用吗？教你估算每月流量需求](monthly-data-usage-guide.md)
+- [机场节点流量倍率是什么意思？0.5x、1x、2x 怎么算？](monthly-data-usage-multiplier-guide.md)
